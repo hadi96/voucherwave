@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; connect-src https://identitytoolkit.googleapis.com https://firestore.googleapis.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Delete account · VoucherWave</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<header><div class="wrap">
+<nav><a class="brand" href="index.html"><img src="icon.png" alt="">VoucherWave</a>
+<a href="index.html">Privacy policy</a><a href="delete-account.html" aria-current="page">Delete account</a>
+<a href="id-delete-account.html" lang="id">Bahasa Indonesia</a></nav>
+<h1>Delete account</h1><p class="lead">Delete your VoucherWave cloud account and its data here, without installing the app.</p>
+</div></header>
+<main class="wrap"><div class="two"><div>
+<h2>What is deleted</h2><ul><li>Your account and email address</li><li>The IDs used to send you notifications</li><li>If you created the business: its routers, vouchers, sales, team members and settings, for everyone</li></ul>
+<h2>What stays</h2><ul><li>Data on phones that have the app. Uninstall the app to erase it.</li><li>Vouchers on the MikroTik router itself. The app does not remove them from the router.</li><li>If you only joined a business: its vouchers and sales, which belong to its owner</li></ul>
+<p>The data is removed from the live database immediately. Google can take up to 180 days to clear its backups. This cannot be undone.</p>
+<h2>In the app</h2><p>Open Settings, Cloud account, Delete account, and confirm with your password or Google account.</p>
+<p>You cannot sign in? Write to <a href="mailto:hadisaputra55@gmail.com">hadisaputra55@gmail.com</a> from the email address of your account.</p></div>
+<div id="panel"><noscript>This form needs JavaScript. You can also use the app or write to us.</noscript>
+<p id="status" role="status" hidden></p>
+<form id="sign" hidden><h2>Sign in to continue</h2>
+<label for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+<label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
+<button id="next">Continue</button><button id="forgot" type="button">Forgot password</button><p>You use Google to sign in? Enter your email and choose Forgot password. Set a password with the link you receive, then sign in here.</p></form>
+<div id="confirm" tabindex="-1" hidden><h2>Delete this account?</h2><p id="who"></p><p id="what"></p>
+<button id="erase" type="button">Delete permanently</button><button id="cancel" type="button">Cancel</button></div>
+<div id="done" tabindex="-1" hidden><h2>Your account is deleted</h2><p>You can close this page.</p></div>
+</div></div></main>
+<footer><div class="wrap">VoucherWave</div></footer>
+<script type="application/json" id="texts">{"checking": "Checking…", "deleting": "Deleting, keep this page open…", "sending": "Sending…", "founder": "You created the business “{name}”. It is deleted with all its routers, vouchers, sales and team members, for everyone.", "member": "You leave the business “{name}”. Its vouchers and sales stay with its owner.", "onlyAccount": "This account does not belong to a business. Only the account itself is deleted.", "wrong": "The email or password is not correct.", "tooMany": "Too many attempts. Wait a few minutes and try again.", "network": "No connection. Check your internet and try again.", "failed": "It did not finish. Try again; it continues where it stopped.", "resetSent": "If this email has an account, a link to set a new password is on its way."}</script>
+<script type="module" src="form.js"></script>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; connect-src https://identitytoolkit.googleapis.com https://firestore.googleapis.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Hapus akun · VoucherWave</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<header><div class="wrap">
+<nav><a class="brand" href="id.html"><img src="icon.png" alt="">VoucherWave</a>
+<a href="id.html">Kebijakan privasi</a><a href="id-delete-account.html" aria-current="page">Hapus akun</a>
+<a href="delete-account.html" lang="en">English</a></nav>
+<h1>Hapus akun</h1><p class="lead">Hapus akun cloud VoucherWave dan datanya di sini, tanpa memasang aplikasinya.</p>
+</div></header>
+<main class="wrap"><div class="two"><div>
+<h2>Yang dihapus</h2><ul><li>Akun dan alamat email Anda</li><li>ID yang dipakai untuk mengirim notifikasi</li><li>Jika Anda yang membuat usahanya: router, voucher, penjualan, anggota tim, dan pengaturannya, untuk semua orang</li></ul>
+<h2>Yang tetap ada</h2><ul><li>Data di ponsel yang memasang aplikasi. Copot aplikasi untuk menghapusnya.</li><li>Voucher di router MikroTik itu sendiri. Aplikasi tidak menghapusnya dari router.</li><li>Jika Anda hanya bergabung ke sebuah usaha: voucher dan penjualannya, karena itu milik pemilik usaha</li></ul>
+<p>Data langsung dihapus dari database aktif. Google dapat memerlukan hingga 180 hari untuk membersihkan cadangannya. Tindakan ini tidak bisa dibatalkan.</p>
+<h2>Lewat aplikasi</h2><p>Buka Pengaturan, Akun cloud, Hapus akun, lalu konfirmasi dengan kata sandi atau akun Google Anda.</p>
+<p>Tidak bisa masuk? Kirim email ke <a href="mailto:hadisaputra55@gmail.com">hadisaputra55@gmail.com</a> dari alamat email akun Anda.</p></div>
+<div id="panel"><noscript>Formulir ini memerlukan JavaScript. Anda juga bisa memakai aplikasi atau mengirim email.</noscript>
+<p id="status" role="status" hidden></p>
+<form id="sign" hidden><h2>Masuk untuk melanjutkan</h2>
+<label for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+<label for="password">Kata sandi</label><input id="password" type="password" autocomplete="current-password" required>
+<button id="next">Lanjutkan</button><button id="forgot" type="button">Lupa kata sandi</button><p>Biasanya masuk dengan Google? Isi email Anda, lalu pilih Lupa kata sandi. Buat kata sandi lewat tautan yang dikirim, lalu masuk di sini.</p></form>
+<div id="confirm" tabindex="-1" hidden><h2>Hapus akun ini?</h2><p id="who"></p><p id="what"></p>
+<button id="erase" type="button">Hapus permanen</button><button id="cancel" type="button">Batal</button></div>
+<div id="done" tabindex="-1" hidden><h2>Akun Anda sudah dihapus</h2><p>Anda bisa menutup halaman ini.</p></div>
+</div></div></main>
+<footer><div class="wrap">VoucherWave</div></footer>
+<script type="application/json" id="texts">{"checking": "Memeriksa…", "deleting": "Menghapus, jangan tutup halaman ini…", "sending": "Mengirim…", "founder": "Anda yang membuat usaha “{name}”. Usaha ini dihapus beserta semua router, voucher, penjualan, dan anggota timnya, untuk semua orang.", "member": "Anda keluar dari usaha “{name}”. Voucher dan penjualannya tetap milik pemilik usaha.", "onlyAccount": "Akun ini tidak tergabung dalam usaha apa pun. Hanya akunnya yang dihapus.", "wrong": "Email atau kata sandi salah.", "tooMany": "Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.", "network": "Tidak ada koneksi. Periksa internet Anda, lalu coba lagi.", "failed": "Penghapusan belum selesai. Coba lagi; prosesnya dilanjutkan dari yang tersisa.", "resetSent": "Jika email ini punya akun, tautan untuk membuat kata sandi baru sedang dikirim."}</script>
+<script type="module" src="form.js"></script>
+</html>
